@@ -6,3 +6,6 @@
     torchaudio         0.10.0
     torchtext          0.11.0
     torchvision        0.11.1
+
+* editor
+    latest vscode
