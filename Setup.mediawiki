@@ -1,0 +1,8 @@
+* python version
+    Python 3.9.9
+
+* pytorch version
+    torch              1.10.0
+    torchaudio         0.10.0
+    torchtext          0.11.0
+    torchvision        0.11.1
